@@ -1,0 +1,6 @@
+{
+  "appId": "com.asistencia.jugadores",
+  "appName": "Asistencia Jugadores",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}

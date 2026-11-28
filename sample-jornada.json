@@ -1,0 +1,41 @@
+{
+  "dia": "2026-11-28",
+  "idLiga": 2,
+  "liga": "Liga de las Estrellas ED",
+  "idCategoria": 10,
+  "categoria": "Libre_Sabatina",
+  "idTorneo": 69,
+  "torneo": "ED-LIBRE_SABATINA-27A",
+  "partidos": [
+    {
+      "versus": {
+        "equipo": "Arsenal_Ed1",
+        "idEquipo": 96,
+        "equipoVisitante": "Inter_miami",
+        "idEquipoVisitante": 914,
+        "hora": "9:10 AM",
+        "campo": null
+      }
+    },
+    {
+      "versus": {
+        "equipo": "Real_Madrid_Spq",
+        "idEquipo": 303,
+        "equipoVisitante": "Classic",
+        "idEquipoVisitante": 888,
+        "hora": "9:50 AM",
+        "campo": null
+      }
+    },
+    {
+      "versus": {
+        "equipo": "Chelsea",
+        "idEquipo": 32,
+        "equipoVisitante": "Barcelona",
+        "idEquipoVisitante": 211,
+        "hora": "10:30 AM",
+        "campo": null
+      }
+    }
+  ]
+}
